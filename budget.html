@@ -128,37 +128,98 @@
             <hr>
 
 
+        <!-- Budget Records Overview -->
         <section id="my-budgets">
-        <h3>My Budgets</h3>
+            <h3>My Budgets</h3>
 
-        <table border="1">
-            <caption>Monthly Budget Overview</caption>
+            <table border="1">
+                <caption>Monthly Budget Overview</caption>
 
-            <thead>
-                <tr>
-                    <th scope="col">Budget Name</th>
-                    <th scope="col">Budget Limit</th>
-                    <th scope="col">Amount Spent</th>
-                    <th scope="col">Remaining Balance</th>
-                </tr>
-            </thead>
+                <thead>
+                    <tr>
+                        <th scope="col">No.</th>
+                        <th scope="col">Budget Name</th>
+                        <th scope="col">Category</th>
+                        <th scope="col">Budget Limit (ETB)</th>
+                        <th scope="col">Amount Spent (ETB)</th>
+                        <th scope="col">Remaining Balance (ETB)</th>
+                        <th scope="col">Usage</th>
+                        <th scope="col">Status</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
 
-            <tbody>
-                <tr>
-                    <td colspan="4">
-                        No budgets have been created yet.
-                    </td>
-                </tr>
-            </tbody>
-        </table>
+                <tbody>
+                    <tr>
+                        <td colspan="9">
+                            No budgets have been created yet. Fill out the form above to set your first budget.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
 
+        <hr>
+
+        <!-- Budget Summary & Analytics -->
         <section id="budget-summary">
             <h3>Budget Summary</h3>
-            <p>Total Budget: Not available yet</p>
-            <p>Total Spent: Not available yet</p>
-            <p>Remaining Balance: Not available yet</p>
 
+            <table border="1">
+                <caption>Overall Budget Status</caption>
+                <tbody>
+                    <tr>
+                        <th scope="row">Total Budget Allocated:</th>
+                        <td>ETB 0.00</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Total Amount Spent:</th>
+                        <td>ETB 0.00</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Total Remaining Balance:</th>
+                        <td>ETB 0.00</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Overall Budget Utilization:</th>
+                        <td>
+                            <meter min="0" max="100" low="70" high="90" optimum="50" value="0">0%</meter> 0%
+                        </td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Active Budgets Count:</th>
+                        <td>0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Budget Tips and Best Practices -->
+        <section id="budget-tips">
+            <h3>Budgeting Tips & Strategies</h3>
+
+            <details>
+                <summary><strong>The 50/30/20 Budgeting Rule</strong></summary>
+                <p>
+                    A proven budgeting framework allocates your after-tax income into three buckets:
+                </p>
+                <ul>
+                    <li><strong>50% Needs:</strong> Rent, groceries, transportation, utilities, and essential healthcare.</li>
+                    <li><strong>30% Wants:</strong> Dining out, entertainment, shopping, and hobbies.</li>
+                    <li><strong>20% Savings & Debt:</strong> Emergency fund, investments, and loan repayments.</li>
+                </ul>
+            </details>
+
+            <br>
+
+            <details>
+                <summary><strong>How SpendSense Alerts Work</strong></summary>
+                <p>
+                    SpendSense tracks your recorded expenses against each category limit. When your expenses reach the alert threshold (default 80%), an early warning is displayed so you can adjust spending before the month ends.
+                </p>
+            </details>
         </section>
     
     </main>
