@@ -160,10 +160,91 @@
     <section id="about">
         <h2>About SpendSense</h2>
         <p>
-            SpendSense goes beyond recording past transactions.
-            It helps users anticipate financial challenges and
-            make informed spending decisions.
+            SpendSense goes beyond simply recording past transactions.
+            It provides predictive budgeting insights to help users anticipate
+            financial bottlenecks, avoid month-end deficits, and build disciplined
+            saving habits.
         </p>
+    </section>
+
+    <hr>
+
+    <!-- Frequently Asked Questions -->
+    <section id="faq">
+        <h2>Frequently Asked Questions (FAQ)</h2>
+
+        <details>
+            <summary><strong>What is predictive budgeting?</strong></summary>
+            <p>
+                Unlike traditional budgeting which only tallies what you already spent,
+                predictive budgeting uses your spending velocity and historical patterns
+                to forecast whether you will run out of funds before your next payday.
+            </p>
+        </details>
+
+        <br>
+
+        <details>
+            <summary><strong>How do budget alerts work?</strong></summary>
+            <p>
+                You can configure custom thresholds (such as 75% or 90%) for each expense category.
+                When your cumulative category spending approaches that mark, early warnings
+                prompt you to slow down discretionary spending.
+            </p>
+        </details>
+
+        <br>
+
+        <details>
+            <summary><strong>What currency does SpendSense use?</strong></summary>
+            <p>
+                All calculations, budgets, income logs, and reports in SpendSense are denominated
+                in Ethiopian Birr (ETB).
+            </p>
+        </details>
+    </section>
+
+    <hr>
+
+    <!-- Feedback & Inquiries Form -->
+    <section id="contact">
+        <h2>User Feedback & Support</h2>
+        <p>Have a question or suggestion for SpendSense? Send us a message:</p>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Send us your feedback</legend>
+
+                <p>
+                    <label for="user-name">Your Full Name:</label><br>
+                    <input type="text" id="user-name" name="user-name" placeholder="e.g. Abebe Bikila" required>
+                </p>
+
+                <p>
+                    <label for="user-email">Email Address:</label><br>
+                    <input type="email" id="user-email" name="user-email" placeholder="e.g. abebe@example.com" required>
+                </p>
+
+                <p>
+                    <label for="feedback-category">Topic:</label><br>
+                    <select id="feedback-category" name="feedback-category" required>
+                        <option value="">Select a topic</option>
+                        <option value="feature-request">Feature Request</option>
+                        <option value="bug-report">Bug Report</option>
+                        <option value="general-inquiry">General Inquiry</option>
+                        <option value="budget-question">Budgeting Advice</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="feedback-message">Message:</label><br>
+                    <textarea id="feedback-message" name="feedback-message" rows="4" cols="40" placeholder="Type your message here..." required></textarea>
+                </p>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear</button>
+            </fieldset>
+        </form>
     </section>
 </main>
 
