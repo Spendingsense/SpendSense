@@ -42,29 +42,120 @@
         </ul>
     </section>
 
+    <hr>
+
     <section id="features">
-        <h2>Our Features</h2>
+        <h2>Key Capabilities</h2>
 
         <article>
-            <h3>Expense Tracking</h3>
-            <p>Keep track of your daily expenses.</p>
+            <h3>1. Daily Expense Tracking</h3>
+            <p>Categorize and record purchases in ETB to understand day-to-day spending habits.</p>
         </article>
 
         <article>
-            <h3>Spending Analysis</h3>
-            <p>Understand where your money goes.</p>
+            <h3>2. Dynamic Spending Analysis</h3>
+            <p>Group expenditures into categories like Food, Transport, and Healthcare to see where money flows.</p>
         </article>
 
         <article>
-            <h3>Expense Prediction</h3>
-            <p>Estimate future expenses from spending patterns.</p>
+            <h3>3. Predictive Forecasting</h3>
+            <p>Project end-of-month expenses using historical daily run-rates before deficits occur.</p>
         </article>
 
         <article>
-            <h3>Budget Alerts</h3>
-            <p>Get early warnings when you may exceed your budget.</p>
+            <h3>4. Budget Alerts</h3>
+            <p>Set custom threshold percentages (e.g., 80%) to receive early warnings prior to budget exhaustion.</p>
         </article>
     </section>
+
+    <hr>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works">
+        <h2>How SpendSense Works</h2>
+        <p>A simple, disciplined 4-step workflow to master your personal finances:</p>
+
+        <ol>
+            <li>
+                <strong>Record Your Income Sources:</strong>
+                Log your primary salary, freelance projects, and allowances in the
+                <a href="income.html">Income Module</a>.
+            </li>
+            <li>
+                <strong>Log Daily Expenditures:</strong>
+                Record expenses with date, category, and amount in the
+                <a href="expenses.html">Expense Management Module</a>.
+            </li>
+            <li>
+                <strong>Define Spending Limits:</strong>
+                Set category-based monthly caps and alert thresholds in the
+                <a href="budget.html">Budget Module</a>.
+            </li>
+            <li>
+                <strong>Review Performance & Predictions:</strong>
+                Monitor category breakdowns, historical trends, and predictions in
+                <a href="reports.html">Financial Reports</a>.
+            </li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <!-- Dashboard Snapshot Table -->
+    <section id="dashboard-preview">
+        <h2>Monthly Financial Snapshot (Sample Overview)</h2>
+        <p>Here is how SpendSense aggregates your figures to give you a clear financial picture:</p>
+
+        <table border="1">
+            <caption>Sample Monthly Balance Sheet</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Financial Metric</th>
+                    <th scope="col">Target / Limit (ETB)</th>
+                    <th scope="col">Actual (ETB)</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Utilization</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Total Income</td>
+                    <td>25,000.00</td>
+                    <td>26,500.00</td>
+                    <td>+1,500.00 (Exceeded Target)</td>
+                    <td>
+                        <meter min="0" max="100" value="100" optimum="100">100%</meter> 100%
+                    </td>
+                </tr>
+                <tr>
+                    <td>Total Expenses</td>
+                    <td>18,000.00</td>
+                    <td>14,250.00</td>
+                    <td>Under Budget (Healthy)</td>
+                    <td>
+                        <meter min="0" max="18000" value="14250" low="12000" high="16000" optimum="10000">79%</meter> 79%
+                    </td>
+                </tr>
+                <tr>
+                    <td>Monthly Budget Cap</td>
+                    <td>18,000.00</td>
+                    <td>18,000.00</td>
+                    <td>Active (3,750.00 remaining)</td>
+                    <td>
+                        <meter min="0" max="100" value="79">79%</meter> 79%
+                    </td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th scope="row">Net Monthly Savings:</th>
+                    <td colspan="4"><strong>ETB 12,250.00 (46.2% Savings Rate)</strong></td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <hr>
 
     <section id="about">
         <h2>About SpendSense</h2>
