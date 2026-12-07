@@ -3,166 +3,173 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Financial Analysis and Reports</title>
+    <title>SpendSense | Financial Analysis and Reports</title>
 </head>
 <body>
 
     <header>
-        <h1>Financial Analysis and Reports</h1>
+        <h1>SpendSense</h1>
+        <p>Your money. Your future. Your control.</p>
+
         <nav>
-            <a href="index.html">Back to Home</a>
-            <a href="income.html">Go To Income</a>
-            <a href="expenses.html">Go To Expense</a>
+            <a href="index.html">Home</a> |
+            <a href="income.html">Income</a> |
+            <a href="expenses.html">Expenses</a> |
+            <a href="budget.html">Budget</a> |
+            <a href="reports.html">Reports &amp; Analysis</a>
         </nav>
-        <br>
-        <br>
     </header>
 
+    <hr>
+
     <main>
-        <section>
+        <h2>Financial Analysis and Reports</h2>
+        <p>Review expense breakdowns, spending rankings, and historical monthly balances.</p>
+
+        <section id="expense-category-summary">
+            <h3>Expenses by Category</h3>
             <table border="1">
-                <caption>Summary of the expenses by catagory</caption>
+                <caption>Summary of Expenses by Category</caption>
                 <thead>
                     <tr>
-                        <th>No</th>
-                        <th>catagory</th>
-                        <th>Item/Descriptions</th>
-                        <th>Quantity</th>
-                        <th>Unit Fee&lpar;ETB&rpar;</th>
-                        <th>Total</th>
+                        <th scope="col">No.</th>
+                        <th scope="col">Category</th>
+                        <th scope="col">Item / Description</th>
+                        <th scope="col">Quantity</th>
+                        <th scope="col">Unit Fee (ETB)</th>
+                        <th scope="col">Total (ETB)</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>1</td>
-                        <td>No record</td>
-                        <td>No record</td>
-                        <td>No record</td>
-                        <td>No record</td>
-                        <td>No record</td>
-                        
+                        <td colspan="6">No expense records available.</td>
                     </tr>
-                    
                 </tbody>
                 <tfoot>
                     <tr>
-                        <td></td>
-                        <td></td> 
-                        <td></td>
-                        <td></td>
-                        <th>Grand Total</th>
-                        <th>No records</th>
-                    </tr>
-                </tfoot>
-            </table>
-            <br>
-            <br>
-
-
-
-        </section>
-
-
-        <section>
-            <table border="1">
-                <caption>Summary table from Highest Spending to the Lowest</caption>
-                <thead>
-                    <tr>
-                        <th>No</th>
-                        <th>catagory</th>
-                        <th>Total Spending</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>No Records</td>
-                        <td>No records</td>
-                    </tr>
-                    
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <th></th>
-                        <th>Grand Total</th>
-                        <th>No records</th>
+                        <th scope="row" colspan="5">Grand Total</th>
+                        <td>ETB 0.00</td>
                     </tr>
                 </tfoot>
             </table>
         </section>
 
-        <p>Total Expense From the second table ETB: 0.00</p>
-        <P>Total Income from the Income Managment page: ETB: 0.00</P>
-        <p>Remaining Amount from the above two datas: ETB: 0.00</p>
-       <section>
-             <table border="1">
-                <caption>Historical Records</caption>
+        <hr>
+
+        <section id="highest-spending">
+            <h3>Spending Ranking</h3>
+            <table border="1">
+                <caption>Summary Table from Highest Spending to Lowest</caption>
                 <thead>
                     <tr>
-                        <th>Month</th>
-                        <th>Income</th>
-                        <th> Expense</th>
-                        <th>Balance</th>
+                        <th scope="col">No.</th>
+                        <th scope="col">Category</th>
+                        <th scope="col">Total Spending (ETB)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td colspan="3">No spending records available.</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="2">Grand Total</th>
+                        <td>ETB 0.00</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="financial-summary">
+            <h3>Financial Summary</h3>
+            <p>Total Expenses: ETB 0.00</p>
+            <p>Total Income: ETB 0.00</p>
+            <p>Remaining Balance: ETB 0.00</p>
+        </section>
+
+        <hr>
+
+        <section id="historical-records">
+            <h3>Historical Records</h3>
+            <table border="1">
+                <caption>Monthly Income and Expense History</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Month</th>
+                        <th scope="col">Income (ETB)</th>
+                        <th scope="col">Expense (ETB)</th>
+                        <th scope="col">Balance (ETB)</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
                         <td>January</td>
-                        <td>No Records</td>
                         <td>No records</td>
-                        <td>No Records</td>
+                        <td>No records</td>
+                        <td>No records</td>
                     </tr>
-                    
                 </tbody>
                 <tfoot>
                     <tr>
-                        <th></th>
-                        <th></th>
-                        <th></th>
+                        <th scope="row">Total</th>
+                        <td>ETB 0.00</td>
+                        <td>ETB 0.00</td>
+                        <td>ETB 0.00</td>
                     </tr>
                 </tfoot>
             </table>
-       </section>
+        </section>
 
-       <section>
-        <h3>Reports and Actions</h3>
-            <form action="/generate-report" method="POST">
+        <hr>
+
+        <section id="report-actions">
+            <h3>Reports and Actions</h3>
+            <form action="#" method="post">
                 <fieldset>
-                    <legend>Selecting a reporting period </legend>
-                
-                    <label for="start-date">Start date</label>
-                        <input type="date" id="start-date" name="start_date">
-                        <br>
-                        <br>
+                    <legend>Select a Reporting Period</legend>
 
-                    <label for="end-date">Start date</label>
+                    <p>
+                        <label for="start-date">Start Date:</label><br>
+                        <input type="date" id="start-date" name="start_date">
+                    </p>
+
+                    <p>
+                        <label for="end-date">End Date:</label><br>
                         <input type="date" id="end-date" name="end_date">
-                        <br>
-                        <br>
+                    </p>
                 </fieldset>
 
                 <fieldset>
-                    <legend>Catagory Expense</legend>
-                
-                    <label for="catagory">Catagory Filter</label>
-                    <select id="catagory" name="catagory">
-                        <option value="all">All catagory</option>
-                        <option value="Food">Food</option>
-                        <option value="Transportation">Transportation</option>
-                        <option value="Stationary">Stationary</option>
-                        <option value="Accomodations">Accomodations</option>
-                    </select>
-                </fieldset>    
+                    <legend>Category Expense Filter</legend>
+
+                    <p>
+                        <label for="category">Category Filter:</label><br>
+                        <select id="category" name="category">
+                            <option value="all">All Categories</option>
+                            <option value="food">Food</option>
+                            <option value="transport">Transportation</option>
+                            <option value="education">Education Materials</option>
+                            <option value="snacks-and-drinks">Snacks and Drinks</option>
+                            <option value="health">Healthcare</option>
+                            <option value="entertainment">Entertainment</option>
+                            <option value="shopping">Shopping</option>
+                            <option value="utilities">Utilities &amp; Housing</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+                </fieldset>
 
                 <button type="submit">Generate Report</button>
-
+                <button type="reset">Clear Form</button>
             </form>
-      
-
-
-
-       </section>
+        </section>
     </main>
+
+    <hr>
+
     <footer>
         <p>&copy; 2026 SpendSense. All rights reserved.</p>
     </footer>

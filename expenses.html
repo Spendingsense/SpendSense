@@ -12,17 +12,18 @@
     <!-- Header and Navigation -->
     <header>
         <h1>SpendSense</h1>
-        <p>Smart Financial Management System</p>
+        <p>Your money. Your future. Your control.</p>
 
         <nav>
             <a href="index.html">Home</a> |
             <a href="income.html">Income</a> |
             <a href="expenses.html">Expenses</a> |
-            <a href="budget.html">Budget</a>
-            <a href="reports.html">Financial Analysis and Reports</a>
-
+            <a href="budget.html">Budget</a> |
+            <a href="reports.html">Reports &amp; Analysis</a>
         </nav>
     </header>
+
+    <hr>
 
     <main>
 
@@ -46,7 +47,7 @@
         <section>
             <h3>Add New Expense</h3>
 
-            <form>
+            <form action="#" method="post">
                 <div>
                     <label for="description">Expense Description:</label>
                     <input type="text" id="description" name="description" placeholder="Enter expense description"
@@ -70,11 +71,12 @@
                         <option value="">Select Category</option>
                         <option value="food">Food</option>
                         <option value="transport">Transportation</option>
-                        <option value="education">Education materials</option>
-                        <option value="snacks and drinks">Snacks and Drinks</option>
+                        <option value="education">Education Materials</option>
+                        <option value="snacks-and-drinks">Snacks and Drinks</option>
                         <option value="health">Healthcare</option>
                         <option value="entertainment">Entertainment</option>
                         <option value="shopping">Shopping</option>
+                        <option value="utilities">Utilities &amp; Housing</option>
                         <option value="other">Other</option>
                     </select>
                 </div>
@@ -100,12 +102,12 @@
             <table border="1">
                 <thead>
                     <tr>
-                        <th>No.</th>
-                        <th>Description</th>
-                        <th>Category</th>
-                        <th>Amount (ETB)</th>
-                        <th>Date</th>
-                        <th>Actions</th>
+                        <th scope="col">No.</th>
+                        <th scope="col">Description</th>
+                        <th scope="col">Category</th>
+                        <th scope="col">Amount (ETB)</th>
+                        <th scope="col">Date</th>
+                        <th scope="col">Actions</th>
                     </tr>
                 </thead>
 
@@ -146,13 +148,13 @@
             <ul>
                 <li>Food: ETB 0.00</li>
                 <li>Transportation: ETB 0.00</li>
-                <li>Education materials: ETB 0.00</li>
+                <li>Education Materials: ETB 0.00</li>
                 <li>Snacks and Drinks: ETB 0.00</li>
                 <li>Healthcare: ETB 0.00</li>
                 <li>Entertainment: ETB 0.00</li>
                 <li>Shopping: ETB 0.00</li>
+                <li>Utilities &amp; Housing: ETB 0.00</li>
                 <li>Other: ETB 0.00</li>
-
             </ul>
         </section>
 
@@ -170,6 +172,8 @@
         </section>
 
     </main>
+
+    <hr>
 
     <!-- Footer -->
     <footer>
