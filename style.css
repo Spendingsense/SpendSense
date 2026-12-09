@@ -74,3 +74,253 @@ footer {
 footer p {
     margin: 0;
 }
+
+/* =========================================
+   SPENDSENSE - HOMEPAGE STYLING
+   ========================================= */
+
+/* General sections */
+#home,
+#features,
+#how-it-works,
+#dashboard-preview,
+#about,
+#faq,
+#contact,
+#add-income,
+#income-records,
+#total-income {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 24px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+/* Section headings */
+main h2 {
+    color: #1e3a5f;
+    margin-bottom: 12px;
+}
+
+main h3 {
+    color: #2b4f7c;
+}
+
+/* Homepage introduction */
+#home {
+    text-align: center;
+    padding: 35px 25px;
+}
+
+#home > p {
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+#home ul {
+    text-align: left;
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 2;
+}
+
+/* Homepage feature articles */
+#features article {
+    background-color: #f4f6f8;
+    padding: 18px;
+    margin: 15px 0;
+    border-left: 4px solid #1e3a5f;
+    border-radius: 5px;
+}
+
+#features article h3 {
+    margin-top: 0;
+}
+
+/* How it works */
+#how-it-works ol {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+#how-it-works li {
+    padding-left: 5px;
+    margin-bottom: 10px;
+}
+
+/* Tables - Homepage and Income */
+#dashboard-preview table,
+#income-records table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background-color: #ffffff;
+}
+
+#dashboard-preview caption {
+    font-weight: bold;
+    color: #1e3a5f;
+    padding: 12px;
+}
+
+#dashboard-preview th,
+#income-records th {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    padding: 13px;
+    text-align: left;
+}
+
+#dashboard-preview td,
+#income-records td,
+#dashboard-preview tfoot th {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+}
+
+#dashboard-preview tr:nth-child(even),
+#income-records tr:nth-child(even) {
+    background-color: #f4f6f8;
+}
+
+#dashboard-preview meter {
+    accent-color: #1e3a5f;
+}
+
+/* FAQ */
+#faq details {
+    background-color: #f4f6f8;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+#faq summary {
+    color: #1e3a5f;
+    cursor: pointer;
+}
+
+#faq details p {
+    margin-bottom: 0;
+}
+
+/* Feedback form */
+#contact fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+#contact legend {
+    color: #1e3a5f;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+#contact input,
+#contact select,
+#contact textarea,
+#add-income input,
+#add-income select,
+#add-income textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    margin-top: 6px;
+}
+
+#contact input:focus,
+#contact select:focus,
+#contact textarea:focus,
+#add-income input:focus,
+#add-income select:focus,
+#add-income textarea:focus {
+    outline: none;
+    border-color: #1e3a5f;
+    box-shadow: 0 0 0 2px rgba(30, 58, 95, 0.12);
+}
+
+/* =========================================
+   INCOME MANAGEMENT MODULE STYLING
+   ========================================= */
+
+/* Income page introduction */
+main > h2 {
+    margin-bottom: 5px;
+}
+
+main > h2 + p {
+    color: #64748b;
+    margin-top: 0;
+}
+
+/* Income form */
+#add-income form {
+    max-width: 550px;
+}
+
+#add-income label,
+#contact label {
+    font-weight: bold;
+    color: #334155;
+}
+
+/* Buttons */
+#add-income button,
+#contact button {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 8px 5px 0 0;
+    font-size: 14px;
+}
+
+#add-income button:hover,
+#contact button:hover {
+    background-color: #2b4f7c;
+}
+
+/* Total income summary */
+#total-income {
+    background-color: #eaf0f7;
+    border-left: 5px solid #1e3a5f;
+}
+
+#total-income p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1e3a5f;
+}
+
+/* Responsive tables and sections */
+@media (max-width: 700px) {
+    #dashboard-preview,
+    #income-records {
+        overflow-x: auto;
+    }
+
+    #dashboard-preview table,
+    #income-records table {
+        min-width: 550px;
+    }
+
+    #home,
+    #features,
+    #how-it-works,
+    #about,
+    #faq,
+    #contact,
+    #add-income,
+    #total-income {
+        padding: 16px;
+    }
+}
+
