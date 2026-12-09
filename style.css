@@ -324,3 +324,283 @@ main > h2 + p {
     }
 }
 
+
+
+/* =========================================
+   SPENDSENSE - BUDGET MANAGEMENT STYLING
+   Budget Page - Koket
+========================================= */
+
+/* Budget Guidelines */
+#budget-instructions {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 24px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #1e3a5f;
+}
+
+#budget-instructions h3 {
+    color: #1e3a5f;
+    margin-top: 0;
+}
+
+#budget-instructions ol {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+#budget-instructions li {
+    padding-left: 5px;
+    margin-bottom: 6px;
+}
+
+/* Budget Creation Section */
+#budget {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 24px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+#budget h3 {
+    color: #1e3a5f;
+    margin-top: 0;
+}
+
+#budget form {
+    max-width: 650px;
+}
+
+#budget fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 22px;
+}
+
+#budget legend {
+    color: #1e3a5f;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+#budget label {
+    display: inline-block;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 4px;
+}
+
+#budget input,
+#budget select,
+#budget textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    margin-top: 6px;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+#budget input:focus,
+#budget select:focus,
+#budget textarea:focus {
+    outline: none;
+    border-color: #1e3a5f;
+    box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.12);
+}
+
+#budget textarea {
+    resize: vertical;
+}
+
+#budget small {
+    display: block;
+    color: #64748b;
+    margin-top: 7px;
+    line-height: 1.5;
+}
+
+/* Budget Form Buttons */
+#budget button {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 8px 8px 0 0;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+#budget button:hover {
+    background-color: #2b4f7c;
+}
+
+#budget button[type="reset"] {
+    background-color: #64748b;
+}
+
+#budget button[type="reset"]:hover {
+    background-color: #475569;
+}
+
+/* My Budgets Section */
+#my-budgets {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 24px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+#my-budgets h3 {
+    color: #1e3a5f;
+    margin-top: 0;
+}
+
+#my-budgets table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background-color: #ffffff;
+}
+
+#my-budgets caption {
+    font-weight: bold;
+    color: #1e3a5f;
+    padding: 12px;
+}
+
+#my-budgets th {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    padding: 13px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+#my-budgets td {
+    padding: 13px;
+    border: 1px solid #d1d5db;
+}
+
+#my-budgets tbody tr:nth-child(even) {
+    background-color: #f4f6f8;
+}
+
+/* Budget Summary */
+#budget-summary {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 24px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #1e3a5f;
+}
+
+#budget-summary h3 {
+    color: #1e3a5f;
+    margin-top: 0;
+}
+
+#budget-summary table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#budget-summary th {
+    background-color: #f4f6f8;
+    color: #1e3a5f;
+    text-align: left;
+    width: 55%;
+}
+
+#budget-summary th,
+#budget-summary td {
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+}
+
+#budget-summary meter {
+    width: 150px;
+    max-width: 100%;
+    accent-color: #1e3a5f;
+}
+
+/* Budget Tips */
+#budget-tips {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 24px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+#budget-tips h3 {
+    color: #1e3a5f;
+    margin-top: 0;
+}
+
+#budget-tips details {
+    background-color: #f4f6f8;
+    padding: 16px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+#budget-tips summary {
+    color: #1e3a5f;
+    cursor: pointer;
+}
+
+#budget-tips details p {
+    line-height: 1.7;
+}
+
+#budget-tips details ul {
+    line-height: 1.9;
+}
+
+/* Budget Page Responsive Design */
+@media (max-width: 700px) {
+
+    #budget-instructions,
+    #budget,
+    #my-budgets,
+    #budget-summary,
+    #budget-tips {
+        padding: 16px;
+    }
+
+    #my-budgets {
+        overflow-x: auto;
+    }
+
+    #my-budgets table {
+        min-width: 850px;
+    }
+
+    #budget fieldset {
+        padding: 14px;
+    }
+
+    #budget button {
+        margin-bottom: 8px;
+    }
+
+    #budget-summary th,
+    #budget-summary td {
+        padding: 10px;
+    }
+}
