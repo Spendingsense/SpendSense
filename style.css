@@ -8,18 +8,18 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     line-height: 1.6;
     color: #222222;
-    background-color: #f4f6f8;
+    background-color: #F0FDFA;
 }
 
 hr {
     border: none;
-    border-top: 1px solid #d1d5db;
+    border-top: 1px solid #A7DCD5;
     margin: 20px 0;
 }
 
 /* Header & Navigation */
 header {
-    background-color: #1e3a5f;
+    background-color: #0F766E;
     color: #ffffff;
     text-align: center;
     padding: 20px 16px;
@@ -31,7 +31,7 @@ header h1 {
 
 header p {
     margin: 0 0 12px 0;
-    color: #e2e8f0;
+    color: #99F6E4;
 }
 
 nav {
@@ -40,7 +40,7 @@ nav {
     align-items: center;
     flex-wrap: wrap;
     gap: 8px;
-    color: #94a3b8;
+    color: #0D9488;
 }
 
 nav a {
@@ -51,7 +51,7 @@ nav a {
 }
 
 nav a:hover {
-    background-color: #2b4f7c;
+    background-color: #115E59;
 }
 
 /* Main Container */
@@ -63,7 +63,7 @@ main {
 
 /* Footer */
 footer {
-    background-color: #1e3a5f;
+    background-color: #0F766E;
     color: #ffffff;
     text-align: center;
     padding: 16px;
@@ -94,17 +94,17 @@ footer p {
     padding: 25px;
     margin-bottom: 24px;
     border-radius: 8px;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #99F6E4;
 }
 
 /* Section headings */
 main h2 {
-    color: #1e3a5f;
+    color: #0F766E;
     margin-bottom: 12px;
 }
 
 main h3 {
-    color: #2b4f7c;
+    color: #115E59;
 }
 
 /* Homepage introduction */
@@ -113,7 +113,7 @@ main h3 {
     padding: 35px 25px;
 }
 
-#home > p {
+#home>p {
     max-width: 750px;
     margin: 15px auto;
 }
@@ -127,10 +127,10 @@ main h3 {
 
 /* Homepage feature articles */
 #features article {
-    background-color: #f4f6f8;
+    background-color: #F0FDFA;
     padding: 18px;
     margin: 15px 0;
-    border-left: 4px solid #1e3a5f;
+    border-left: 4px solid #0F766E;
     border-radius: 5px;
 }
 
@@ -160,13 +160,13 @@ main h3 {
 
 #dashboard-preview caption {
     font-weight: bold;
-    color: #1e3a5f;
+    color: #0F766E;
     padding: 12px;
 }
 
 #dashboard-preview th,
 #income-records th {
-    background-color: #1e3a5f;
+    background-color: #0F766E;
     color: #ffffff;
     padding: 13px;
     text-align: left;
@@ -176,28 +176,28 @@ main h3 {
 #income-records td,
 #dashboard-preview tfoot th {
     padding: 12px;
-    border: 1px solid #d1d5db;
+    border: 1px solid #A7DCD5;
 }
 
 #dashboard-preview tr:nth-child(even),
 #income-records tr:nth-child(even) {
-    background-color: #f4f6f8;
+    background-color: #F0FDFA;
 }
 
 #dashboard-preview meter {
-    accent-color: #1e3a5f;
+    accent-color: #0F766E;
 }
 
 /* FAQ */
 #faq details {
-    background-color: #f4f6f8;
+    background-color: #F0FDFA;
     padding: 15px;
     border-radius: 5px;
     margin-bottom: 10px;
 }
 
 #faq summary {
-    color: #1e3a5f;
+    color: #0F766E;
     cursor: pointer;
 }
 
@@ -207,13 +207,13 @@ main h3 {
 
 /* Feedback form */
 #contact fieldset {
-    border: 1px solid #cbd5e1;
+    border: 1px solid #A7DCD5;
     border-radius: 6px;
     padding: 20px;
 }
 
 #contact legend {
-    color: #1e3a5f;
+    color: #0F766E;
     font-weight: bold;
     padding: 0 8px;
 }
@@ -227,7 +227,7 @@ main h3 {
     width: 100%;
     max-width: 500px;
     padding: 11px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #A7DCD5;
     border-radius: 5px;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 15px;
@@ -241,8 +241,8 @@ main h3 {
 #add-income select:focus,
 #add-income textarea:focus {
     outline: none;
-    border-color: #1e3a5f;
-    box-shadow: 0 0 0 2px rgba(30, 58, 95, 0.12);
+    border-color: #0F766E;
+    box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.15);
 }
 
 /* =========================================
@@ -250,11 +250,11 @@ main h3 {
    ========================================= */
 
 /* Income page introduction */
-main > h2 {
+main>h2 {
     margin-bottom: 5px;
 }
 
-main > h2 + p {
+main>h2+p {
     color: #64748b;
     margin-top: 0;
 }
@@ -273,7 +273,7 @@ main > h2 + p {
 /* Buttons */
 #add-income button,
 #contact button {
-    background-color: #1e3a5f;
+    background-color: #0F766E;
     color: #ffffff;
     padding: 11px 20px;
     border: none;
@@ -285,23 +285,24 @@ main > h2 + p {
 
 #add-income button:hover,
 #contact button:hover {
-    background-color: #2b4f7c;
+    background-color: #115E59;
 }
 
 /* Total income summary */
 #total-income {
-    background-color: #eaf0f7;
-    border-left: 5px solid #1e3a5f;
+    background-color: #CCFBF1;
+    border-left: 5px solid #0F766E;
 }
 
 #total-income p {
     font-size: 20px;
     font-weight: bold;
-    color: #1e3a5f;
+    color: #0F766E;
 }
 
 /* Responsive tables and sections */
 @media (max-width: 700px) {
+
     #dashboard-preview,
     #income-records {
         overflow-x: auto;
@@ -337,12 +338,12 @@ main > h2 + p {
     padding: 25px;
     margin-bottom: 24px;
     border-radius: 8px;
-    border: 1px solid #e2e8f0;
-    border-left: 5px solid #1e3a5f;
+    border: 1px solid #99F6E4;
+    border-left: 5px solid #0F766E;
 }
 
 #budget-instructions h3 {
-    color: #1e3a5f;
+    color: #0F766E;
     margin-top: 0;
 }
 
@@ -362,11 +363,11 @@ main > h2 + p {
     padding: 25px;
     margin-bottom: 24px;
     border-radius: 8px;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #99F6E4;
 }
 
 #budget h3 {
-    color: #1e3a5f;
+    color: #0F766E;
     margin-top: 0;
 }
 
@@ -375,13 +376,13 @@ main > h2 + p {
 }
 
 #budget fieldset {
-    border: 1px solid #cbd5e1;
+    border: 1px solid #A7DCD5;
     border-radius: 8px;
     padding: 22px;
 }
 
 #budget legend {
-    color: #1e3a5f;
+    color: #0F766E;
     font-weight: bold;
     padding: 0 10px;
 }
@@ -399,7 +400,7 @@ main > h2 + p {
     width: 100%;
     max-width: 100%;
     padding: 12px;
-    border: 1px solid #cbd5e1;
+    border: 1px solid #A7DCD5;
     border-radius: 5px;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 15px;
@@ -412,8 +413,8 @@ main > h2 + p {
 #budget select:focus,
 #budget textarea:focus {
     outline: none;
-    border-color: #1e3a5f;
-    box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.12);
+    border-color: #0F766E;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
 }
 
 #budget textarea {
@@ -429,7 +430,7 @@ main > h2 + p {
 
 /* Budget Form Buttons */
 #budget button {
-    background-color: #1e3a5f;
+    background-color: #0F766E;
     color: #ffffff;
     padding: 12px 22px;
     border: none;
@@ -442,7 +443,7 @@ main > h2 + p {
 }
 
 #budget button:hover {
-    background-color: #2b4f7c;
+    background-color: #115E59;
 }
 
 #budget button[type="reset"] {
@@ -459,11 +460,11 @@ main > h2 + p {
     padding: 25px;
     margin-bottom: 24px;
     border-radius: 8px;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #99F6E4;
 }
 
 #my-budgets h3 {
-    color: #1e3a5f;
+    color: #0F766E;
     margin-top: 0;
 }
 
@@ -476,12 +477,12 @@ main > h2 + p {
 
 #my-budgets caption {
     font-weight: bold;
-    color: #1e3a5f;
+    color: #0F766E;
     padding: 12px;
 }
 
 #my-budgets th {
-    background-color: #1e3a5f;
+    background-color: #0F766E;
     color: #ffffff;
     padding: 13px;
     text-align: left;
@@ -490,11 +491,11 @@ main > h2 + p {
 
 #my-budgets td {
     padding: 13px;
-    border: 1px solid #d1d5db;
+    border: 1px solid #A7DCD5;
 }
 
 #my-budgets tbody tr:nth-child(even) {
-    background-color: #f4f6f8;
+    background-color: #F0FDFA;
 }
 
 /* Budget Summary */
@@ -503,12 +504,12 @@ main > h2 + p {
     padding: 25px;
     margin-bottom: 24px;
     border-radius: 8px;
-    border: 1px solid #e2e8f0;
-    border-left: 5px solid #1e3a5f;
+    border: 1px solid #99F6E4;
+    border-left: 5px solid #0F766E;
 }
 
 #budget-summary h3 {
-    color: #1e3a5f;
+    color: #0F766E;
     margin-top: 0;
 }
 
@@ -519,8 +520,8 @@ main > h2 + p {
 }
 
 #budget-summary th {
-    background-color: #f4f6f8;
-    color: #1e3a5f;
+    background-color: #F0FDFA;
+    color: #0F766E;
     text-align: left;
     width: 55%;
 }
@@ -528,13 +529,13 @@ main > h2 + p {
 #budget-summary th,
 #budget-summary td {
     padding: 14px;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #99F6E4;
 }
 
 #budget-summary meter {
     width: 150px;
     max-width: 100%;
-    accent-color: #1e3a5f;
+    accent-color: #0F766E;
 }
 
 /* Budget Tips */
@@ -543,24 +544,24 @@ main > h2 + p {
     padding: 25px;
     margin-bottom: 24px;
     border-radius: 8px;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #99F6E4;
 }
 
 #budget-tips h3 {
-    color: #1e3a5f;
+    color: #0F766E;
     margin-top: 0;
 }
 
 #budget-tips details {
-    background-color: #f4f6f8;
+    background-color: #F0FDFA;
     padding: 16px;
     border-radius: 6px;
     margin-bottom: 12px;
-    border: 1px solid #e2e8f0;
+    border: 1px solid #99F6E4;
 }
 
 #budget-tips summary {
-    color: #1e3a5f;
+    color: #0F766E;
     cursor: pointer;
 }
 
@@ -603,4 +604,250 @@ main > h2 + p {
     #budget-summary td {
         padding: 10px;
     }
+}
+
+/* =========================================
+   SPENDSENSE - EXPENSE MANAGEMENT STYLING
+   Expense Page
+   ========================================= */
+
+/* Expense Page Sections */
+#expense-instructions,
+#add-expense,
+#expense-records,
+#expense-summary,
+#category-breakdown {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 24px;
+    border-radius: 8px;
+    border: 1px solid #99F6E4;
+}
+
+/* Section Headings */
+#expense-instructions h3,
+#add-expense h3,
+#expense-records h3,
+#expense-summary h3,
+#category-breakdown h3 {
+    color: #0F766E;
+    margin-top: 0;
+}
+
+/* Expense Instructions */
+#expense-instructions {
+    border-left: 5px solid #0F766E;
+}
+
+#expense-instructions ol {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+#expense-instructions li {
+    margin-bottom: 6px;
+}
+
+/* Expense Form */
+#add-expense form {
+    max-width: 650px;
+}
+
+#add-expense label {
+    display: block;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 4px;
+}
+
+#add-expense input,
+#add-expense select,
+#add-expense textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    border: 1px solid #A7DCD5;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+/* Input Focus */
+#add-expense input:focus,
+#add-expense select:focus,
+#add-expense textarea:focus {
+    outline: none;
+    border-color: #0F766E;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+/* Expense Form Buttons */
+#add-expense button {
+    background-color: #0F766E;
+    color: #ffffff;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 8px 8px 0 0;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+#add-expense button:hover {
+    background-color: #115E59;
+}
+
+/* Expense Records Table */
+#expense-records table,
+#category-breakdown table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background-color: #ffffff;
+}
+
+/* Table Headings */
+#expense-records th,
+#category-breakdown th {
+    background-color: #0F766E;
+    color: #ffffff;
+    padding: 13px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* Table Cells */
+#expense-records td,
+#category-breakdown td {
+    padding: 13px;
+    border: 1px solid #A7DCD5;
+}
+
+/* Alternating Table Rows */
+#expense-records tbody tr:nth-child(even),
+#category-breakdown tbody tr:nth-child(even) {
+    background-color: #F0FDFA;
+}
+
+/* Table Hover */
+#expense-records tbody tr:hover,
+#category-breakdown tbody tr:hover {
+    background-color: #CCFBF1;
+}
+
+/* Expense Summary */
+#expense-summary {
+    background-color: #CCFBF1;
+    border-left: 5px solid #0F766E;
+}
+
+#expense-summary p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #0F766E;
+}
+
+/* Category Breakdown */
+#category-breakdown {
+    border-left: 5px solid #115E59;
+}
+
+/* Responsive Expense Page */
+@media (max-width: 700px) {
+
+    #expense-instructions,
+    #add-expense,
+    #expense-records,
+    #expense-summary,
+    #category-breakdown {
+        padding: 16px;
+    }
+
+    #expense-records,
+    #category-breakdown {
+        overflow-x: auto;
+    }
+
+    #expense-records table,
+    #category-breakdown table {
+        min-width: 650px;
+    }
+
+    #add-expense button {
+        margin-bottom: 8px;
+    }
+}
+
+/* =========================================
+   EXPENSE PAGE - HTML CONNECTIONS
+   ========================================= */
+
+/* Important Information Section */
+#expense-notes {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 24px;
+    border-radius: 8px;
+    border: 1px solid #99F6E4;
+}
+
+#expense-notes h3 {
+    color: #0F766E;
+    margin-top: 0;
+}
+
+/* Category Breakdown List */
+#category-breakdown ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+#category-breakdown li {
+    background-color: #F0FDFA;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-left: 4px solid #0F766E;
+    border-radius: 5px;
+}
+
+/* Expense Summary Cards */
+#expense-summary .expense-summary-card {
+    background-color: #F0FDFA;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 6px;
+    border: 1px solid #99F6E4;
+}
+
+#expense-summary h4 {
+    color: #334155;
+    margin-top: 0;
+}
+
+#expense-summary p {
+    margin-bottom: 0;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 700px) {
+    #expense-notes {
+        padding: 16px;
+    }
+
+    #expense-summary .expense-summary-card {
+        padding: 12px;
+    }
+}
+
+/* SpendSense Burgundy & Maroon Theme */
+button,
+nav a {
+    transition: background-color 0.25s ease, color 0.25s ease;
 }
